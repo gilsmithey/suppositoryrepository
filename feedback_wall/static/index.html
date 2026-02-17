@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Positive Feedback Wall</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div id="wall">
+    <div id="slide" class="slide">
+      <div class="quote-mark">&ldquo;</div>
+      <p id="message" class="message"></p>
+      <div class="attribution">
+        <span id="customer-name" class="customer-name"></span>
+        <span id="date" class="date"></span>
+      </div>
+    </div>
+    <div id="counter" class="counter"></div>
+  </div>
+  <div id="empty-state" class="empty-state" style="display:none">
+    <p>Waiting for positive feedback&hellip;</p>
+  </div>
+  <script src="/static/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+[Unit]
+Description=Positive Feedback Wall
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/suppositoryrepository/feedback_wall
+EnvironmentFile=/home/pi/suppositoryrepository/.env
+ExecStart=/home/pi/suppositoryrepository/.venv/bin/python app.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

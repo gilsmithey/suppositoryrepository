@@ -2,3 +2,4 @@
 __pycache__/
 *.pyc
 .venv/
+feedback_wall/feedback.db
